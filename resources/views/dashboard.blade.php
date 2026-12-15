@@ -56,6 +56,12 @@
             <span class="pc-mtext">Dashboard</span>
           </a>
         </li>
+        <li class="pc-item">
+          <a href="{{ url('/pertemuan/14') }}" class="pc-link">
+            <span class="pc-micon"><i class="ti ti-gauge"></i></span>
+            <span class="pc-mtext">Pertemuan 14</span>
+          </a>
+        </li>
 
         <li class="pc-item pc-caption">
           <label>UI Components</label>
